@@ -6,6 +6,8 @@
 
 # keep trash out of git context
 *.pycache
+__pycache__
+app/__pycache__
 *.temp 
 
 
