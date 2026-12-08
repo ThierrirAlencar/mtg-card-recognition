@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pytesseract
+requests
+python-dotenv
+flask 
+flask-openapi3

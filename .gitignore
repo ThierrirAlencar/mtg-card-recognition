@@ -1,0 +1,12 @@
+# keep enviroment dependencies out of git context 
+.venv
+
+# keep enviroment variables out of git context
+.env
+
+# keep trash out of git context
+*.pycache
+*.temp 
+
+
+
