@@ -1,5 +1,5 @@
 # keep enviroment dependencies out of git context 
-.venv
+
 
 # keep enviroment variables out of git context
 .env
@@ -9,6 +9,7 @@
 __pycache__
 app/__pycache__
 *.temp 
+data/.processed
 
 
 

@@ -1,3 +1,5 @@
+
+# Stage 1 - simple image recogntion using scryfall api
 opencv-python
 numpy
 pytesseract
@@ -5,3 +7,13 @@ requests
 python-dotenv
 flask 
 flask-openapi3
+
+
+#Stage 2 - Actual learning 
+
+torch
+# torchvision
+transformers
+# pillow
+# faiss-cpu
+sqlite-vec

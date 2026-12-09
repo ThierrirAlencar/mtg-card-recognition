@@ -1,9 +1,7 @@
-from errno import EDEADLK
 import cv2
 import numpy as np
+from app.config.config import CARD_HEIGHT, CARD_WIDTH
 
-CARD_WIDTH = 744
-CARD_HEIGHT = 1039
 
 def order_points(points):
     # Create a blank image made from zeros using Numpy 

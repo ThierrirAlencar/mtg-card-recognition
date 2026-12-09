@@ -36,7 +36,7 @@ def recognize(image_path):
         )
 
     # 4. Salvar imagens intermediárias
-    output_dir = Path("data/processed")
+    output_dir = Path("data/.processed")
     output_dir.mkdir(parents=True, exist_ok=True)
 
     cv2.imwrite(
